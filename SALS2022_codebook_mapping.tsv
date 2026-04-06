@@ -1,0 +1,88 @@
+dataset_col	matched_codebook_var	kor_desc	code_desc	source
+NUM	NUM	아이디	2014년 NUM과 중복됨 // 분석시 유의 필요	
+YEAR	YEAR	발생연도	2015, 2016, 2017	
+YRNUM				
+REGION	REGION	지역 위원회	1=인천, 2=광주, 3=수원오산, 4=용인화성, 5=고양, 6=구리남양주 7=천안,안성,평택	
+NEWREGION	NEWREGION	추가 지역 여부	1;2015년 초기지역, 2;2016추가지역, 3;2017추가지역	
+SALS	SALS	SALS 시행 여부	1;시행, 2;시행하지 않음	
+noSALScause				
+g_call_day	g_call_day	신고년월일		call_d
+g_call_time	g_call_time	신고시간		call_t
+month	month	연월요약	1508; 15년 8월 //분기별 구분 위해 사용, 신고 시각 기준	
+g_fs	g_fs	지역소방서		fs
+key_sn	key_sn	재난번호		jaenan_sn
+gugub_n	gugub_n	구급일지 일련번호		EMS_sn
+g_sex	g_sex	성별	1=남자, 2=여자	sex
+g_age	g_age	나이	구급일지상 나이	age
+g_distance	g_distance	출동 현장 거리		
+any_frosc	any_frosc	현장any ROSC	1=됨, 2=안됨	세부상황표 C_ROSC
+survarr	survarr	병원도착시생존	1=됨, 2=안됨	의무기록조사 PRE_ER_ROSC
+any_edrose				
+allrosc	allrosc	장소에 관계없이 any ROSC	1=예, 2=아니오	
+survadm	survadm	생존입원_수정		
+surdc				
+goodcpc				
+x_public	x_public	공공장소발생	1=공공장소, 2=집, 3=요양시설, 4=기타, 99=없음	세부상황표 C_PLACE
+x_home				
+x_wit	x_wit	목격	1=예, 2=아니오, 9=모름	C_WITNESS
+x_famresp	x_famresp	가족일차반응	1=에, 2=아니오, 9=모름	C_WITNESS_MAN
+x_bcpr	x_bcpr	발견자CPR	1=예, 2=아니오, 9=모름	C_BYSTANDER_CPR
+x_ecg	x_ecg	초기리듬	1=VF/VT, 2=PEA, 3=Asystole, 4=미상, 9=시행안함	C_AED_ECG
+x_EKG				
+x_shkble	x_shkble	제세동가능초기리듬	1=shockable, 2=아니요	
+x_utstein	x_utstein	Utstein여부(wit, shkble)	1=예, 2=아니오	
+x_baed_attach	x_baed_attach	발견자AED착용여부	1=예, 2=아니오	C_PREH_AED_ATTACH
+x_baed_shk	x_baed_shk	발견자AEDshock	1=예, 2=아니오	C_PREH_AED
+x_119shk	x_119shk	구급대shock	1=예, 2=아니오	C_DEFIB
+x_defib_suc				
+x_defib_num				
+hypertension				
+diabetes	diabetes	당뇨	1=예, 2= 아니요	구급일지
+stroke	stroke	뇌졸중	1=예, 2= 아니요	구급일지
+Puldz				
+heart_disease	heart_disease	심장질환	1=예, 2= 아니요	구급일지
+tuberculosis	tuberculosis	결핵	1=예, 2= 아니요	구급일지
+hepatitis	hepatitis	간염	1=예, 2= 아니요	구급일지
+LC				
+allergy	allergy	알레르기	1=예, 2= 아니요	구급일지
+cancer	cancer	암병력	1=예, 2= 아니요	구급일지
+CRF	CRF	신장질환	1=예, 2= 아니요	구급일지
+PCI	PCI	응급PCI여부	1=예, 2=아니오	병원후
+TTM	TTM	TTM여부	1=예, 2=아니오	병원후
+ECMO	ECMO	E-CPR여부	1=예, 2=아니오	병원후
+inji				
+call_to_compress	call_to_compress	신고-가슴압박시간	시간 단위	심정지기록지
+backup	backup	후발대도착여부	1=도착, 2=안옴	심정지기록지
+Timetobackup	Timetobackup	후발대도착까지시간		심정지기록지
+alarm	alarm	지도의사일림시도	1=예, 2=아니오, 9=모름	심정지기록지
+Aairway	Aairway	igel+Ettube	1=성공 2=안됨	심정지기록지
+Ivsuccess	Ivsuccess	IV성공여부	1=성공, 2=실패, 3=필요없음, 9=모름	iv에 한해서 1,2에 대해 분석
+Ivtime	Ivtime	IV성공까지 시간		심정지기록지
+Ivattempt	Ivattempt	IV시도횟수		
+epinephrine_try				
+toEPItime	toEPItime	epinephrine투여까지시간	99=투여안함	심정지기록지
+epi_num	epi_num	총epi 투여횟수		
+toAMItime	toAMItime	amiodarone 투여까지시간		
+amiodarone				
+CPRtime	CPRtime	현장 CPR 시간	현장에서 CPR 시행한 시간 (애매한 변수)	심정지기록지
+amplitude	amplitude	현장 층수	현장 건물 층수	심정지기록지
+elevator	elevator	엘리베이터 사용여부	계단/있음/	심정지기록지
+distance	distance	출동 현장 거리		
+Rearrest	Rearrest	심정지 재발여부	함/안함	심정지기록지
+ReA_place	ReA_place	심정지 재발 장소	현장/계단/엘리베이터/구급차	심정지기록지
+ReA_time	ReA_time	심정지 재발 발생 시간		심정지기록지
+ReA_num	ReA_num	총 심정지 재발 횟수		심정지기록지
+place2	place2	심정지 발생 장소		세부상황표
+RTI	RTI	Response Time Interval	(신고-현장도착) 분	
+STI	STI	Scene Time Interval	(현장도착-병원출발) 분	
+TTI	TTI	Total Transport Time	(병원출발-병원도착) 분	
+TPT	TPT	Total Prehospital Time	(신고-병원도착)분	
+NFI	NFI	No Flow Time	(신고-CPR시작)분	
+NFI119	NFI119	No Flow Time 119	(신고-119CPR시작)분	calltime-119_CPR_time
+SCI	SCI	scene CPR interval	(현장도착-119CPR시작)분	fieldtime-119_CPR_time
+A_LFI	A_LFI	현장도착-최초ROSC	(현장도착-최초ROSC)분	fieldtime-total_rosc_time
+b_LFI	b_LFI	Low Flow Time	(CPR시작-최초ROSC)분	
+CTRT	CTRT	Call To ROSC Time	(신고-최초ROSC)분	
+SDI	SDI	현장도착-최초제세동시간	(현장도착_최초제세동)분	fieldtime-x_defib_time
+ARTI	ARTI	activationRTI	(신고-출동)분   //2014년 없음	구급일지
+C_lowflow	C_lowflow		목격시간-최초ROSC	구급일지

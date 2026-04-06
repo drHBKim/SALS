@@ -1,0 +1,3 @@
+outcome,n,event_rate,screened,sig_adj,sig_uni,file
+goodcpc,16473,0.05906635099860377,60,28,52,advanced_outputs/sals_overall_screen_goodcpc.csv
+survadm,16461,0.1984083591519349,61,23,51,advanced_outputs/sals_overall_screen_survadm.csv

@@ -1,0 +1,88 @@
+﻿dataset_variable,match_status,codebook_variable,korean_description,code_definition,note
+NUM,confirmed,NUM,아이디,2014년 NUM과 중복됨 // 분석시 유의 필요,
+YEAR,confirmed,YEAR,발생연도,"2015, 2016, 2017",
+YRNUM,confirmed_inferred,YRNUM,연도+일련번호(케이스 ID),연도+순번 형식 식별자,사용자 확인으로 확정
+REGION,confirmed,REGION,지역 위원회,"1=인천, 2=광주, 3=수원오산, 4=용인화성, 5=고양, 6=구리남양주 7=천안,안성,평택",
+NEWREGION,confirmed,NEWREGION,추가 지역 여부,"1;2015년 초기지역, 2;2016추가지역, 3;2017추가지역",
+SALS,confirmed,SALS,SALS 시행 여부,"1;시행, 2;시행하지 않음",
+noSALScause,confirmed_inferred,noSALScause,SALS 미시행 사유,자유기술 텍스트,사용자 확인으로 확정
+g_call_day,confirmed,g_call_day,신고년월일,,
+g_call_time,confirmed,g_call_time,신고시간,,
+month,confirmed,month,연월요약,"1508; 15년 8월 //분기별 구분 위해 사용, 신고 시각 기준",
+g_fs,confirmed,g_fs,지역소방서,,
+key_sn,confirmed,key_sn,재난번호,,
+gugub_n,confirmed,gugub_n,구급일지 일련번호,,
+g_sex,confirmed,g_sex,성별,"1=남자, 2=여자",
+g_age,confirmed,g_age,나이,구급일지상 나이,
+g_distance,confirmed,g_distance,출동 현장 거리,,
+any_frosc,confirmed,any_frosc,현장any ROSC,"1=됨, 2=안됨",
+survarr,confirmed,survarr,병원도착시생존,"1=됨, 2=안됨",
+any_edrose,high_conf_inferred,any_edrosc,응급실CPR후자발순환회복,"1=됨, 2=안됨, 8=내원시이미ROSC 9=입력없음",변수명 변경/오탈자 가능성
+allrosc,confirmed,allrosc,장소에 관계없이 any ROSC,"1=예, 2=아니오",
+survadm,confirmed,survadm,생존입원_수정,,
+surdc,high_conf_inferred,survdc,생존퇴원,"1=예, 2=아니오",변수명 변경/오탈자 가능성
+goodcpc,high_conf_inferred,good_cpc,"CPC1,2","1=에, 2=아니오",변수명 변경/오탈자 가능성
+x_public,confirmed,x_public,공공장소발생,"1=공공장소, 2=집, 3=요양시설, 4=기타, 99=없음",
+x_home,high_conf_inferred,x_house,집에서 발생,"1=예, 2= 아니요",변수명 변경/오탈자 가능성
+x_wit,confirmed,x_wit,목격,"1=예, 2=아니오, 9=모름",
+x_famresp,confirmed,x_famresp,가족일차반응,"1=에, 2=아니오, 9=모름",
+x_bcpr,confirmed,x_bcpr,발견자CPR,"1=예, 2=아니오, 9=모름",
+x_ecg,confirmed,x_ecg,초기리듬,"1=VF/VT, 2=PEA, 3=Asystole, 4=미상, 9=시행안함",
+x_EKG,high_conf_inferred,x_ecg,초기리듬,"1=VF/VT, 2=PEA, 3=Asystole, 4=미상, 9=시행안함",변수명 변경/오탈자 가능성
+x_shkble,confirmed,x_shkble,제세동가능초기리듬,"1=shockable, 2=아니요",
+x_utstein,confirmed,x_utstein,"Utstein여부(wit, shkble)","1=예, 2=아니오",
+x_baed_attach,confirmed,x_baed_attach,발견자AED착용여부,"1=예, 2=아니오",
+x_baed_shk,confirmed,x_baed_shk,발견자AEDshock,"1=예, 2=아니오",
+x_119shk,confirmed,x_119shk,구급대shock,"1=예, 2=아니오",
+x_defib_suc,high_conf_inferred,x_defsuc,제세동성공,"1=예, 0=아니오, 8=모름",변수명 변경/오탈자 가능성
+x_defib_num,confirmed_inferred,x_defib_num,제세동 횟수,정수형 횟수(주로 1~10),사용자 확인으로 확정
+hypertension,high_conf_inferred,hyptention,고혈압,"1=예, 2= 아니요",변수명 변경/오탈자 가능성
+diabetes,confirmed,diabetes,당뇨,"1=예, 2= 아니요",
+stroke,confirmed,stroke,뇌졸중,"1=예, 2= 아니요",
+Puldz,confirmed_inferred,Puldz,폐질환 과거력,"1=예, 2=아니오",사용자 확인으로 확정
+heart_disease,confirmed,heart_disease,심장질환,"1=예, 2= 아니요",
+tuberculosis,confirmed,tuberculosis,결핵,"1=예, 2= 아니요",
+hepatitis,confirmed,hepatitis,간염,"1=예, 2= 아니요",
+LC,confirmed_inferred,LC,간질환/간경변 과거력,"1=예, 2=아니오",사용자 확인으로 확정
+allergy,confirmed,allergy,알레르기,"1=예, 2= 아니요",
+cancer,confirmed,cancer,암병력,"1=예, 2= 아니요",
+CRF,confirmed,CRF,신장질환,"1=예, 2= 아니요",
+PCI,confirmed,PCI,응급PCI여부,"1=예, 2=아니오",
+TTM,confirmed,TTM,TTM여부,"1=예, 2=아니오",
+ECMO,confirmed,ECMO,E-CPR여부,"1=예, 2=아니오",
+inji,high_conf_inferred,inji12,"상황실인지(Y,N)","1=성공,2=출동중인지,실패",변수명 변경/오탈자 가능성
+call_to_compress,confirmed,call_to_compress,신고-가슴압박시간,시간 단위,
+backup,confirmed,backup,후발대도착여부,"1=도착, 2=안옴",
+Timetobackup,confirmed,Timetobackup,후발대도착까지시간,,
+alarm,confirmed,alarm,지도의사일림시도,"1=예, 2=아니오, 9=모름",
+Aairway,confirmed,Aairway,igel+Ettube,1=성공 2=안됨,
+Ivsuccess,confirmed,Ivsuccess,IV성공여부,"1=성공, 2=실패, 3=필요없음, 9=모름",
+Ivtime,confirmed,Ivtime,IV성공까지 시간,,
+Ivattempt,confirmed,Ivattempt,IV시도횟수,,
+epinephrine_try,high_conf_inferred,Epitry,epinephrine투여함,"1=투여, 2=안함",변수명 변경/오탈자 가능성
+toEPItime,confirmed,toEPItime,epinephrine투여까지시간,99=투여안함,
+epi_num,confirmed,epi_num,총epi 투여횟수,,
+toAMItime,confirmed,toAMItime,amiodarone 투여까지시간,,
+amiodarone,high_conf_inferred,ami_num,총amiodarone투여횟수,,변수명 변경/오탈자 가능성
+CPRtime,confirmed,CPRtime,현장 CPR 시간,현장에서 CPR 시행한 시간 (애매한 변수),
+amplitude,confirmed,amplitude,현장 층수,현장 건물 층수,
+elevator,confirmed,elevator,엘리베이터 사용여부,계단/있음/,
+distance,confirmed,distance,출동 현장 거리,,
+Rearrest,confirmed,Rearrest,심정지 재발여부,함/안함,
+ReA_place,confirmed,ReA_place,심정지 재발 장소,현장/계단/엘리베이터/구급차,
+ReA_time,confirmed,ReA_time,심정지 재발 발생 시간,,
+ReA_num,confirmed,ReA_num,총 심정지 재발 횟수,,
+place2,confirmed,place2,심정지 발생 장소,,
+RTI,confirmed,RTI,Response Time Interval,(신고-현장도착) 분,
+STI,confirmed,STI,Scene Time Interval,(현장도착-병원출발) 분,
+TTI,confirmed,TTI,Total Transport Time,(병원출발-병원도착) 분,
+TPT,confirmed,TPT,Total Prehospital Time,(신고-병원도착)분,
+NFI,confirmed,NFI,No Flow Time,(신고-CPR시작)분,
+NFI119,confirmed,NFI119,No Flow Time 119,(신고-119CPR시작)분,
+SCI,confirmed,SCI,scene CPR interval,(현장도착-119CPR시작)분,
+A_LFI,confirmed,A_LFI,현장도착-최초ROSC,(현장도착-최초ROSC)분,
+b_LFI,confirmed,b_LFI,Low Flow Time,(CPR시작-최초ROSC)분,
+CTRT,confirmed,CTRT,Call To ROSC Time,(신고-최초ROSC)분,
+SDI,confirmed,SDI,현장도착-최초제세동시간,(현장도착_최초제세동)분,
+ARTI,confirmed,ARTI,activationRTI,(신고-출동)분   //2014년 없음,
+C_lowflow,confirmed,C_lowflow,,목격시간-최초ROSC,

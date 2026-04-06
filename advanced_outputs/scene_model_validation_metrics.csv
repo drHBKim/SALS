@@ -1,0 +1,12 @@
+metric,value
+auc_apparent,0.8320104056335336
+auc_cv_5fold,0.8257702122806267
+auc_bootstrap_optimism_corrected,0.827796288689806
+brier_apparent,0.1426060373461889
+brier_cv_5fold,0.1450126605402636
+brier_bootstrap_optimism_corrected,0.14439193791574795
+calibration_intercept_apparent,-1.4319288469259105e-16
+calibration_slope_apparent,0.9999999999999999
+calibration_intercept_cv,-0.03171851228075446
+calibration_slope_cv,0.9597529936168495
+bootstrap_iterations_used,200.0

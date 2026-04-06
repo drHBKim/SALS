@@ -1,0 +1,13 @@
+variable,interpretation,OR_per_unit,nomogram_points
+witnessed,yes vs no,1.7799277787236196,9.1
+defib_success,yes vs no,1.5774611654142396,7.2
+hx_heart,yes vs no,1.3720493970957017,5.0
+bystander_cpr,yes vs no,1.208158118988883,3.0
+TTI,per +5 min,1.1749694914895068,2.5
+x_defib_num,per +1 shock,0.9497035017672564,-0.8
+public_place,yes vs no,0.8806473117311084,-2.0
+hx_dm,yes vs no,0.6623824614596269,-6.5
+female,yes vs no,0.6393838423457525,-7.0
+g_age,per +10 years,0.6184811254796817,-7.6
+RTI,per +5 min,0.5427851620100292,-9.6
+STI,per +5 min,0.5301898658086219,-10.0
