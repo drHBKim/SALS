@@ -1,0 +1,3 @@
+# SALS Overall Early-variable Models
+
+## goodcpc\n- outcome cohort n: 16473\n- model n (complete-case): 3455\n- event rate: 0.205\n- selected vars: g_age, female, public_place, witnessed, bystander_cpr, shockable, RTI, STI, TTI, x_defib_num, defib_success, hx_dm, hx_heart, hx_stroke\n- AUC apparent/CV: 0.873 / 0.869\n- Brier apparent/CV: 0.108 / 0.110\n\n## survadm\n- outcome cohort n: 16461\n- model n (complete-case): 3452\n- event rate: 0.386\n- selected vars: g_age, female, public_place, witnessed, bystander_cpr, shockable, RTI, STI, TTI, x_defib_num, defib_success, hx_dm, hx_heart, hx_cancer\n- AUC apparent/CV: 0.817 / 0.813\n- Brier apparent/CV: 0.166 / 0.168\n\n

@@ -1,0 +1,4 @@
+outcome_old,auc_valid_old,auc_valid_new,feature_set,algorithm,delta_auc
+future_prehospital_rosc,0.7221522602310811,0.7110024077151524,core_clean,logit_en,-0.011149852515928704
+good_cpc,0.7233250620347393,0.8936002267915201,core_clean,logit_en,0.17027516475678073
+survival_discharge,0.7368207753426118,0.7680487620196894,core_clean,logit_en,0.0312279866770776

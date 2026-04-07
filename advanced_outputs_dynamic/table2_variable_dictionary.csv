@@ -1,0 +1,18 @@
+variable,description,source,missing_rate,harmonization_rule
+g_age,Age,backbone csv,0.0,adult filter >=18
+female,Sex (female),backbone csv,0.0,g_sex 1/2 recode
+witnessed,Witnessed arrest,backbone csv,0.002871163082063061,x_wit 1/2 recode
+bcpr,Bystander CPR,backbone csv,0.004332846105658802,x_bcpr 1/2 recode
+shockable,Initial shockable rhythm,backbone csv,0.0,x_shkble 1/2 recode
+public_place,Public location,backbone csv,0.0,x_public 1/2 recode
+RTI,Response time interval,backbone csv,0.00031321779077051577,negative/impossible->missing
+STI,Scene time interval,backbone csv,0.0016704948841094174,negative/impossible->missing
+TTI,Transport time interval,backbone csv,0.0018271037794946752,negative/impossible->missing
+future_frosc,Future prehospital ROSC after landmark,derived,,any_frosc + CPRtime proxy
+epi_by_t,Epinephrine by landmark,derived,,epinephrine_try + toEPItime
+amio_by_t,Amiodarone by landmark,derived,,amiodarone + toAMItime
+iv_by_t,IV success by landmark,derived,,Ivsuccess + Ivtime
+surdc_bin,Survival to discharge,backbone csv,0.00041762372102735435,surdc 1/2 recode
+goodcpc_bin,Good CPC,backbone csv,0.00010440593025683859,goodcpc 1/2 recode
+ed_rosc_bin,Sustained ROSC to ED,backbone csv,0.029024848611401127,any_edrose 1/2 recode
+rearrest_bin,Rearrest,backbone csv,0.8320630611818751,Rearrest 1/2 recode

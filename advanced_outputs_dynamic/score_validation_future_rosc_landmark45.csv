@@ -1,0 +1,3 @@
+dataset,auc,auprc,brier,event_rate,n,landmark,model
+derivation_2015_2021,0.9655797101449275,0.5059440559440559,0.09722667064478763,0.0547945205479452,146,45,regularized_logistic_onehot_scorecard
+validation_2022_2023,,0.0,0.03371789917780724,0.0,19,45,regularized_logistic_onehot_scorecard

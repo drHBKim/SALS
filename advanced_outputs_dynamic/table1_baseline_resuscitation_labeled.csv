@@ -1,0 +1,4 @@
+Group,N,"Age, mean (y)","Female, %","Witnessed, %","Bystander CPR, %","Shockable rhythm, %","Public location, %","Hx HTN, %","Hx DM, %","Hx Stroke, %","Hx Heart disease, %","Hx TB, %","Hx LC (hepatitis-coded), %","Hx Cancer, %","RTI, median (min)","STI, median (min)","TTI, median (min)","Prehospital ROSC, %","Survival to discharge, %","Good CPC, %"
+overall_2015_2023,19156,68.70505324702444,35.1,48.0,65.2,17.7,19.0,34.3,24.7,8.6,18.1,0.3,0.1,9.8,6.0,17.0,4.0,21.9,10.0,5.7
+derivation_2015_2021,13995,68.51618435155413,35.1,48.3,63.8,18.1,15.2,32.9,23.5,8.4,18.1,0.3,0.1,9.3,4.0,13.0,2.0,22.0,9.8,5.9
+temporal_validation_2022_2023,5161,69.2172059678357,35.2,47.4,69.0,16.4,29.0,38.3,27.8,9.1,18.2,0.3,0.1,11.0,8.0,20.0,7.0,21.6,10.4,5.3

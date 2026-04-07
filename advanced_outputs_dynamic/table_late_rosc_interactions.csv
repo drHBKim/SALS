@@ -1,0 +1,15 @@
+outcome,modifier,n_model,interaction_p_max
+surdc_bin,shockable,3581,0.31525605681248914
+surdc_bin,witnessed,3570,0.7313867299808774
+surdc_bin,bcpr,3561,0.8887519628286381
+surdc_bin,tti_long,3576,0.9562434131899153
+goodcpc_bin,shockable,3585,0.9085491621948452
+goodcpc_bin,witnessed,3574,0.9253031586278385
+goodcpc_bin,bcpr,3565,0.9453954975983027
+goodcpc_bin,tti_long,3580,0.7296227781832508
+ed_rosc_bin,witnessed,3059,0.9999477227245603
+ed_rosc_bin,bcpr,3050,0.9980842786999171
+rearrest_bin,shockable,2450,0.9357981990358146
+rearrest_bin,witnessed,2440,0.9154440963185032
+rearrest_bin,bcpr,2431,0.9784438934036035
+rearrest_bin,tti_long,2447,0.6549931593787912

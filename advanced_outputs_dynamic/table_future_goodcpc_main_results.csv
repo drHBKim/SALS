@@ -1,0 +1,5 @@
+outcome,outcome_label,model_name,model_label,n_train,n_valid,event_rate_valid,auc_valid,auprc_valid,brier_valid
+future_frosc,Future prehospital ROSC,strict_personalized_0_60_catboost,Strict personalized,44174,22421,0.1534275902056108,0.7672248748136141,0.4146728605268303,0.1174457086370827
+future_frosc,Future prehospital ROSC,maximal_with_proxies_0_60_catboost,Maximal (no downstream),44174,22421,0.1534275902056108,0.9410319744469072,0.8781846704077768,0.0374489364145998
+goodcpc_bin,Good CPC,strict_personalized_0_60_catboost,Strict personalized,44169,22421,0.028767673163552,0.8760896001002455,0.353107995075481,0.028304792507456
+goodcpc_bin,Good CPC,maximal_with_proxies_0_60_catboost,Maximal (no downstream),44169,22421,0.028767673163552,0.9111210549698407,0.504106216273549,0.0229461789122249
